@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>용병 아지트 확률 정보</title>
+<style>
+  :root { --ink: #161b22; --muted: #57606a; --line: #d0d7de; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.7 -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .muted { color: var(--muted); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  h3 { font-size: 15px; margin: 18px 0 6px; }
+  section + section { margin-top: 48px; }
+  .scroll { overflow-x: auto; }
+  :lang(ko) th, :lang(ko) td { word-break: keep-all; }
+</style>
+</head>
+<body>
+<main>
+<section id="ko" lang="ko">
+<h1>용병 아지트 확률 정보</h1>
+<p class="muted">2판 2026-12-11<br><a href="#en">English</a>, <a href="#ja">日本語</a>, <a href="#zh-Hant">繁體中文</a></p>
+<p>용병 모집에 쓰는 계약서와 고급 모집의 확률입니다. 게임 안 모집 화면의 &quot;확률 정보&quot;와 같은 값입니다.</p>
+<p>등급을 먼저 정하고, 그 등급에서 지금 모집에 나오는 용병 가운데 한 명을 같은 확률로 고릅니다. 원정에서 처음 이기면 새 직업이 열리고, 그 직업의 용병도 모집에 나오면서 같은 등급 안의 확률을 다시 나눕니다. 표의 &quot;시작&quot;은 게임을 시작할 때, &quot;전부&quot;는 모든 직업이 열렸을 때의 값입니다.</p>
+<p>확률은 소수점 아래 여섯째 자리까지 반올림해 적습니다.</p>
+<h2>용병 계약서</h2>
+<p>이미 가진 용병도 새 특성으로 합류합니다<br>10회 안에 희귀 등급 이상 확정</p>
+<h3>기본 확률</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/contract_common/base/common"><td>일반</td><td>57%</td><td>7</td><td>8.142857%</td><td>39</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/base/uncommon"><td>고급</td><td>30%</td><td>3</td><td>10%</td><td>18</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/base/rare"><td>희귀</td><td>10%</td><td>4</td><td>2.5%</td><td>31</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/base/epic"><td>영웅</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>10번째 확정</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/contract_common/pity/rare"><td>희귀</td><td>76.923077%</td><td>4</td><td>19.230769%</td><td>31</td><td>2.48139%</td></tr>
+<tr data-row="ko/contract_common/pity/epic"><td>영웅</td><td>23.076923%</td><td>4</td><td>5.769231%</td><td>26</td><td>0.887574%</td></tr>
+</table></div>
+<h3>용병별 확률</h3>
+<div class="scroll"><table>
+<tr><th>용병</th><th>직업</th><th>등급</th><th>모집에 나오는 때</th><th>시작</th><th>전부</th></tr>
+<tr data-row="ko/contract_common/merc/merc_brann"><td>브란</td><td>기사</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_odile"><td>오딜</td><td>사제</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_kestrel"><td>케스트렐</td><td>원소술사</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_pell"><td>펠</td><td>검사</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tobin"><td>토빈</td><td>바드</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_hanna"><td>한나</td><td>궁수</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_godwin"><td>고드윈</td><td>방패병</td><td>일반</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ursa"><td>우르사</td><td>광전사</td><td>일반</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ren"><td>렌</td><td>창병</td><td>일반</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_nia"><td>니아</td><td>암살자</td><td>일반</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tal"><td>탈</td><td>무투가</td><td>일반</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_petra"><td>페트라</td><td>석궁병</td><td>일반</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_jasper"><td>재스퍼</td><td>총사</td><td>일반</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_lina"><td>리나</td><td>소환술사</td><td>일반</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_morg"><td>모르그</td><td>네크로맨서</td><td>일반</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_fern"><td>펀</td><td>드루이드</td><td>일반</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_bea"><td>베아</td><td>성직자</td><td>일반</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_pip"><td>피프</td><td>연금술사</td><td>일반</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tui"><td>투이</td><td>주술사</td><td>일반</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_elden"><td>엘든</td><td>성기사</td><td>일반</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_kira"><td>키라</td><td>마검사</td><td>일반</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_brom"><td>브롬</td><td>룬대장장이</td><td>일반</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_vesna"><td>베스나</td><td>심문관</td><td>일반</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_moss"><td>모스</td><td>포자술사</td><td>일반</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tick"><td>틱</td><td>시간술사</td><td>일반</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_garr"><td>가르</td><td>조련사</td><td>일반</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_bolt"><td>볼트</td><td>기술자</td><td>일반</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_lilia"><td>릴리아</td><td>무희</td><td>일반</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_crow"><td>크로우</td><td>사신</td><td>일반</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_zephyr"><td>제피르</td><td>폭풍술사</td><td>일반</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_oakley"><td>오클리</td><td>뿌리지기</td><td>일반</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_gunnar"><td>군나르</td><td>미늘창병</td><td>일반</td><td>처음부터</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_wren"><td>렌</td><td>매사냥꾼</td><td>일반</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_sage"><td>세이지</td><td>약초사</td><td>일반</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_rafe"><td>레이프</td><td>결투가</td><td>일반</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_flint"><td>플린트</td><td>지맥술사</td><td>일반</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_hazel"><td>헤이즐</td><td>덫사냥꾼</td><td>일반</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_aldo"><td>알도</td><td>전투사제</td><td>일반</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_nyx"><td>닉스</td><td>공허술사</td><td>일반</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ysolde"><td>이졸데</td><td>흑마법사</td><td>고급</td><td>처음부터</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_corvin"><td>코르빈</td><td>기사</td><td>고급</td><td>처음부터</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_juno"><td>주노</td><td>바드</td><td>고급</td><td>처음부터</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_marta"><td>마르타</td><td>방패병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_hagen"><td>하겐</td><td>광전사</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_orel"><td>오렐</td><td>창병</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_silas"><td>실라스</td><td>암살자</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_miho"><td>미호</td><td>무투가</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_rolf"><td>롤프</td><td>석궁병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_rowen"><td>로웬</td><td>총사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_emon"><td>에몬</td><td>소환술사</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_vien"><td>비엔</td><td>네크로맨서</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_vail"><td>바일</td><td>드루이드</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_lucian"><td>루시안</td><td>성직자</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_cray"><td>크레이</td><td>연금술사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_karo"><td>카로</td><td>주술사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_rosalyn"><td>로잘린</td><td>성기사</td><td>고급</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_drake"><td>드레이크</td><td>마검사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_mirela"><td>미렐라</td><td>사제</td><td>희귀</td><td>처음부터</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_aldric"><td>알드릭</td><td>검사</td><td>희귀</td><td>처음부터</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_bern"><td>베른</td><td>방패병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_brigit"><td>브리기트</td><td>광전사</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_cassia"><td>카시아</td><td>창병</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_doran"><td>도란</td><td>무투가</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_iven"><td>이벤</td><td>석궁병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_felix"><td>펠릭스</td><td>총사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_elm"><td>엘름</td><td>드루이드</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_agatha"><td>아가타</td><td>성직자</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_nerissa"><td>네리사</td><td>연금술사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_yara"><td>야라</td><td>주술사</td><td>희귀</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_nox"><td>녹스</td><td>흑마법사</td><td>희귀</td><td>처음부터</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_hulda"><td>훌다</td><td>룬대장장이</td><td>희귀</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_aurel"><td>아우렐</td><td>심문관</td><td>희귀</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_fennel"><td>페넬</td><td>포자술사</td><td>희귀</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_orrin"><td>오린</td><td>시간술사</td><td>희귀</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_rhea"><td>레아</td><td>조련사</td><td>희귀</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_nixie"><td>닉시</td><td>기술자</td><td>희귀</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_sora"><td>소라</td><td>무희</td><td>희귀</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_morrow"><td>모로</td><td>사신</td><td>희귀</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tamsin"><td>탐신</td><td>폭풍술사</td><td>희귀</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_bramble"><td>브램블</td><td>뿌리지기</td><td>희귀</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ottilie"><td>오틸리</td><td>미늘창병</td><td>희귀</td><td>처음부터</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_kito"><td>키토</td><td>매사냥꾼</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_linden"><td>린든</td><td>약초사</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_estelle"><td>에스텔</td><td>결투가</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_tessa"><td>테사</td><td>지맥술사</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_burke"><td>버크</td><td>덫사냥꾼</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_helga"><td>헬가</td><td>전투사제</td><td>희귀</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_umbra"><td>움브라</td><td>공허술사</td><td>희귀</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_sefa"><td>세파</td><td>원소술사</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_vesper"><td>베스퍼</td><td>암살자</td><td>영웅</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_selene"><td>셀레네</td><td>소환술사</td><td>영웅</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_astrid"><td>아스트리드</td><td>네크로맨서</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_gareth"><td>가레스</td><td>성기사</td><td>영웅</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_isidor"><td>이시도르</td><td>마검사</td><td>영웅</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ciel"><td>시엘</td><td>궁수</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_seraphine"><td>세라핀</td><td>사제</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_torvik"><td>토르빅</td><td>룬대장장이</td><td>영웅</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ilse"><td>일제</td><td>심문관</td><td>영웅</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_myra"><td>마이라</td><td>포자술사</td><td>영웅</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_eon"><td>이온</td><td>시간술사</td><td>영웅</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_fang"><td>팽</td><td>조련사</td><td>영웅</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_gideon"><td>기디언</td><td>기술자</td><td>영웅</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_zahra"><td>자라</td><td>무희</td><td>영웅</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_vale"><td>베일</td><td>사신</td><td>영웅</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_raiden"><td>라이덴</td><td>폭풍술사</td><td>영웅</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_thorne"><td>쏜</td><td>뿌리지기</td><td>영웅</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ragnar"><td>라그나르</td><td>미늘창병</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_aerin"><td>에린</td><td>매사냥꾼</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_marigold"><td>메리골드</td><td>약초사</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_dante"><td>단테</td><td>결투가</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_basalt"><td>바살트</td><td>지맥술사</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_snare"><td>스네어</td><td>덫사냥꾼</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_cassius"><td>카시우스</td><td>전투사제</td><td>영웅</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/contract_common/merc/merc_ozric"><td>오즈릭</td><td>공허술사</td><td>영웅</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>지명 계약서</h2>
+<p>후보 3명을 서로 다른 용병으로 뽑아 보여 주고, 그 가운데 한 명을 고르는 계약서입니다. 아래 표는 첫 번째 후보의 확률입니다. 다음 후보도 같은 확률로 뽑으며, 이미 나온 용병이 다시 뽑히면 다른 용병이 나올 때까지 다시 뽑습니다.</p>
+<p>이미 가진 용병도 새 특성으로 합류합니다</p>
+<h3>첫 번째 후보 추첨 기본 확률</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/contract_select/base/uncommon"><td>고급</td><td>60%</td><td>3</td><td>20%</td><td>18</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/base/rare"><td>희귀</td><td>35%</td><td>4</td><td>8.75%</td><td>31</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/base/epic"><td>영웅</td><td>5%</td><td>4</td><td>1.25%</td><td>26</td><td>0.192308%</td></tr>
+</table></div>
+<h3>용병별 확률</h3>
+<div class="scroll"><table>
+<tr><th>용병</th><th>직업</th><th>등급</th><th>모집에 나오는 때</th><th>시작</th><th>전부</th></tr>
+<tr data-row="ko/contract_select/merc/merc_ysolde"><td>이졸데</td><td>흑마법사</td><td>고급</td><td>처음부터</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_corvin"><td>코르빈</td><td>기사</td><td>고급</td><td>처음부터</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_juno"><td>주노</td><td>바드</td><td>고급</td><td>처음부터</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_marta"><td>마르타</td><td>방패병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_hagen"><td>하겐</td><td>광전사</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_orel"><td>오렐</td><td>창병</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_silas"><td>실라스</td><td>암살자</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_miho"><td>미호</td><td>무투가</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_rolf"><td>롤프</td><td>석궁병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_rowen"><td>로웬</td><td>총사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_emon"><td>에몬</td><td>소환술사</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_vien"><td>비엔</td><td>네크로맨서</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_vail"><td>바일</td><td>드루이드</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_lucian"><td>루시안</td><td>성직자</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_cray"><td>크레이</td><td>연금술사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_karo"><td>카로</td><td>주술사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_rosalyn"><td>로잘린</td><td>성기사</td><td>고급</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_drake"><td>드레이크</td><td>마검사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_mirela"><td>미렐라</td><td>사제</td><td>희귀</td><td>처음부터</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_aldric"><td>알드릭</td><td>검사</td><td>희귀</td><td>처음부터</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_bern"><td>베른</td><td>방패병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_brigit"><td>브리기트</td><td>광전사</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_cassia"><td>카시아</td><td>창병</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_doran"><td>도란</td><td>무투가</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_iven"><td>이벤</td><td>석궁병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_felix"><td>펠릭스</td><td>총사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_elm"><td>엘름</td><td>드루이드</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_agatha"><td>아가타</td><td>성직자</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_nerissa"><td>네리사</td><td>연금술사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_yara"><td>야라</td><td>주술사</td><td>희귀</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_nox"><td>녹스</td><td>흑마법사</td><td>희귀</td><td>처음부터</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_hulda"><td>훌다</td><td>룬대장장이</td><td>희귀</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_aurel"><td>아우렐</td><td>심문관</td><td>희귀</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_fennel"><td>페넬</td><td>포자술사</td><td>희귀</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_orrin"><td>오린</td><td>시간술사</td><td>희귀</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_rhea"><td>레아</td><td>조련사</td><td>희귀</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_nixie"><td>닉시</td><td>기술자</td><td>희귀</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_sora"><td>소라</td><td>무희</td><td>희귀</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_morrow"><td>모로</td><td>사신</td><td>희귀</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_tamsin"><td>탐신</td><td>폭풍술사</td><td>희귀</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_bramble"><td>브램블</td><td>뿌리지기</td><td>희귀</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_ottilie"><td>오틸리</td><td>미늘창병</td><td>희귀</td><td>처음부터</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_kito"><td>키토</td><td>매사냥꾼</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_linden"><td>린든</td><td>약초사</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_estelle"><td>에스텔</td><td>결투가</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_tessa"><td>테사</td><td>지맥술사</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_burke"><td>버크</td><td>덫사냥꾼</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_helga"><td>헬가</td><td>전투사제</td><td>희귀</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_umbra"><td>움브라</td><td>공허술사</td><td>희귀</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_sefa"><td>세파</td><td>원소술사</td><td>영웅</td><td>처음부터</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_vesper"><td>베스퍼</td><td>암살자</td><td>영웅</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_selene"><td>셀레네</td><td>소환술사</td><td>영웅</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_astrid"><td>아스트리드</td><td>네크로맨서</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_gareth"><td>가레스</td><td>성기사</td><td>영웅</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_isidor"><td>이시도르</td><td>마검사</td><td>영웅</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_ciel"><td>시엘</td><td>궁수</td><td>영웅</td><td>처음부터</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_seraphine"><td>세라핀</td><td>사제</td><td>영웅</td><td>처음부터</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_torvik"><td>토르빅</td><td>룬대장장이</td><td>영웅</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_ilse"><td>일제</td><td>심문관</td><td>영웅</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_myra"><td>마이라</td><td>포자술사</td><td>영웅</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_eon"><td>이온</td><td>시간술사</td><td>영웅</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_fang"><td>팽</td><td>조련사</td><td>영웅</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_gideon"><td>기디언</td><td>기술자</td><td>영웅</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_zahra"><td>자라</td><td>무희</td><td>영웅</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_vale"><td>베일</td><td>사신</td><td>영웅</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_raiden"><td>라이덴</td><td>폭풍술사</td><td>영웅</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_thorne"><td>쏜</td><td>뿌리지기</td><td>영웅</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_ragnar"><td>라그나르</td><td>미늘창병</td><td>영웅</td><td>처음부터</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_aerin"><td>에린</td><td>매사냥꾼</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_marigold"><td>메리골드</td><td>약초사</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_dante"><td>단테</td><td>결투가</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_basalt"><td>바살트</td><td>지맥술사</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_snare"><td>스네어</td><td>덫사냥꾼</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_cassius"><td>카시우스</td><td>전투사제</td><td>영웅</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ko/contract_select/merc/merc_ozric"><td>오즈릭</td><td>공허술사</td><td>영웅</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>0.192308%</td></tr>
+</table></div>
+<h2>고급 모집</h2>
+<p>이미 가진 용병도 새 특성으로 합류합니다<br>10회 안에 희귀 등급 이상 확정<br>50회 안에 영웅 등급 확정</p>
+<h3>기본 확률</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/premium_standard/base/uncommon"><td>고급</td><td>67%</td><td>3</td><td>22.333333%</td><td>18</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/base/rare"><td>희귀</td><td>30%</td><td>4</td><td>7.5%</td><td>31</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/base/epic"><td>영웅</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>10번째 확정</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/premium_standard/pity/rare"><td>희귀</td><td>90.909091%</td><td>4</td><td>22.727273%</td><td>31</td><td>2.932551%</td></tr>
+<tr data-row="ko/premium_standard/pity/epic"><td>영웅</td><td>9.090909%</td><td>4</td><td>2.272727%</td><td>26</td><td>0.34965%</td></tr>
+</table></div>
+<h3>50번째 확정</h3>
+<div class="scroll"><table>
+<tr><th>등급</th><th>등급 확률</th><th>용병 수 (시작)</th><th>용병 한 명의 확률 (시작)</th><th>용병 수 (전부)</th><th>용병 한 명의 확률 (전부)</th></tr>
+<tr data-row="ko/premium_standard/ceiling/epic"><td>영웅</td><td>100%</td><td>4</td><td>25%</td><td>26</td><td>3.846154%</td></tr>
+</table></div>
+<h3>용병별 확률</h3>
+<div class="scroll"><table>
+<tr><th>용병</th><th>직업</th><th>등급</th><th>모집에 나오는 때</th><th>시작</th><th>전부</th></tr>
+<tr data-row="ko/premium_standard/merc/merc_ysolde"><td>이졸데</td><td>흑마법사</td><td>고급</td><td>처음부터</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_corvin"><td>코르빈</td><td>기사</td><td>고급</td><td>처음부터</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_juno"><td>주노</td><td>바드</td><td>고급</td><td>처음부터</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_marta"><td>마르타</td><td>방패병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_hagen"><td>하겐</td><td>광전사</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_orel"><td>오렐</td><td>창병</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_silas"><td>실라스</td><td>암살자</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_miho"><td>미호</td><td>무투가</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_rolf"><td>롤프</td><td>석궁병</td><td>고급</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_rowen"><td>로웬</td><td>총사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_emon"><td>에몬</td><td>소환술사</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_vien"><td>비엔</td><td>네크로맨서</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_vail"><td>바일</td><td>드루이드</td><td>고급</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_lucian"><td>루시안</td><td>성직자</td><td>고급</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_cray"><td>크레이</td><td>연금술사</td><td>고급</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_karo"><td>카로</td><td>주술사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_rosalyn"><td>로잘린</td><td>성기사</td><td>고급</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_drake"><td>드레이크</td><td>마검사</td><td>고급</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_mirela"><td>미렐라</td><td>사제</td><td>희귀</td><td>처음부터</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_aldric"><td>알드릭</td><td>검사</td><td>희귀</td><td>처음부터</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_bern"><td>베른</td><td>방패병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_brigit"><td>브리기트</td><td>광전사</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_cassia"><td>카시아</td><td>창병</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_doran"><td>도란</td><td>무투가</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_iven"><td>이벤</td><td>석궁병</td><td>희귀</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_felix"><td>펠릭스</td><td>총사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_elm"><td>엘름</td><td>드루이드</td><td>희귀</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_agatha"><td>아가타</td><td>성직자</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_nerissa"><td>네리사</td><td>연금술사</td><td>희귀</td><td>주물 골렘 공방 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_yara"><td>야라</td><td>주술사</td><td>희귀</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_nox"><td>녹스</td><td>흑마법사</td><td>희귀</td><td>처음부터</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_hulda"><td>훌다</td><td>룬대장장이</td><td>희귀</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_aurel"><td>아우렐</td><td>심문관</td><td>희귀</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_fennel"><td>페넬</td><td>포자술사</td><td>희귀</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_orrin"><td>오린</td><td>시간술사</td><td>희귀</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_rhea"><td>레아</td><td>조련사</td><td>희귀</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_nixie"><td>닉시</td><td>기술자</td><td>희귀</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_sora"><td>소라</td><td>무희</td><td>희귀</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_morrow"><td>모로</td><td>사신</td><td>희귀</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_tamsin"><td>탐신</td><td>폭풍술사</td><td>희귀</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_bramble"><td>브램블</td><td>뿌리지기</td><td>희귀</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_ottilie"><td>오틸리</td><td>미늘창병</td><td>희귀</td><td>처음부터</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_kito"><td>키토</td><td>매사냥꾼</td><td>희귀</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_linden"><td>린든</td><td>약초사</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_estelle"><td>에스텔</td><td>결투가</td><td>희귀</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_tessa"><td>테사</td><td>지맥술사</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_burke"><td>버크</td><td>덫사냥꾼</td><td>희귀</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_helga"><td>헬가</td><td>전투사제</td><td>희귀</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_umbra"><td>움브라</td><td>공허술사</td><td>희귀</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_sefa"><td>세파</td><td>원소술사</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_vesper"><td>베스퍼</td><td>암살자</td><td>영웅</td><td>늙은 엄니의 굴 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_selene"><td>셀레네</td><td>소환술사</td><td>영웅</td><td>어미 버섯의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_astrid"><td>아스트리드</td><td>네크로맨서</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_gareth"><td>가레스</td><td>성기사</td><td>영웅</td><td>갱도의 심장 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_isidor"><td>이시도르</td><td>마검사</td><td>영웅</td><td>쇳물 거상 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_ciel"><td>시엘</td><td>궁수</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_seraphine"><td>세라핀</td><td>사제</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_torvik"><td>토르빅</td><td>룬대장장이</td><td>영웅</td><td>수정 거신의 방 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_ilse"><td>일제</td><td>심문관</td><td>영웅</td><td>화장 주교의 제단 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_myra"><td>마이라</td><td>포자술사</td><td>영웅</td><td>포자비 여왕의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_eon"><td>이온</td><td>시간술사</td><td>영웅</td><td>서고 수호자의 열람실 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_fang"><td>팽</td><td>조련사</td><td>영웅</td><td>거대 굴착자의 굴 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_gideon"><td>기디언</td><td>기술자</td><td>영웅</td><td>금고 자동인형의 문 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_zahra"><td>자라</td><td>무희</td><td>영웅</td><td>녹은 비룡의 둥지 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_vale"><td>베일</td><td>사신</td><td>영웅</td><td>서리 망자왕의 왕좌 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_raiden"><td>라이덴</td><td>폭풍술사</td><td>영웅</td><td>폭풍 기관실 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_thorne"><td>쏜</td><td>뿌리지기</td><td>영웅</td><td>고목 뿌리왕의 심연 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_ragnar"><td>라그나르</td><td>미늘창병</td><td>영웅</td><td>처음부터</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_aerin"><td>에린</td><td>매사냥꾼</td><td>영웅</td><td>잠긴 금고의 파수꾼 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_marigold"><td>메리골드</td><td>약초사</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_dante"><td>단테</td><td>결투가</td><td>영웅</td><td>종지기 망령 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_basalt"><td>바살트</td><td>지맥술사</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_snare"><td>스네어</td><td>덫사냥꾼</td><td>영웅</td><td>가시등 여왕 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_cassius"><td>카시우스</td><td>전투사제</td><td>영웅</td><td>정원의 어미의 뜰 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ko/premium_standard/merc/merc_ozric"><td>오즈릭</td><td>공허술사</td><td>영웅</td><td>뼈 거수의 바다 승리 뒤</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>확률 변경 이력</h2>
+<h3>2판 2026-12-11</h3>
+<ul>
+<li>용병 계약서 일반 60% → 57%</li>
+<li>용병 계약서 희귀 9% → 10%</li>
+<li>용병 계약서 영웅 1% → 3%</li>
+<li>고급 모집 고급 67% (신규)</li>
+<li>고급 모집 희귀 30% (신규)</li>
+<li>고급 모집 영웅 3% (신규)</li>
+</ul>
+<h3>1판 2026-12-09</h3>
+<ul>
+<li>용병 계약서 일반 60% (신규)</li>
+<li>용병 계약서 고급 30% (신규)</li>
+<li>용병 계약서 희귀 9% (신규)</li>
+<li>용병 계약서 영웅 1% (신규)</li>
+<li>지명 계약서 고급 60% (신규)</li>
+<li>지명 계약서 희귀 35% (신규)</li>
+<li>지명 계약서 영웅 5% (신규)</li>
+</ul>
+<h2>문의</h2>
+<p><a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a></p>
+</section>
+<section id="en" lang="en">
+<h1>Mercenary Hideout Odds</h1>
+<p class="muted">Version 2, 2026-12-11<br><a href="#ko">한국어</a>, <a href="#ja">日本語</a>, <a href="#zh-Hant">繁體中文</a></p>
+<p>These are the odds of the contracts and Fine Recruitment used to recruit mercenaries. They are the same values as &quot;Odds&quot; on the recruitment screen in the game.</p>
+<p>The rarity is decided first, then one of the mercenaries of that rarity who can currently be recruited is chosen with equal chance. Winning an expedition for the first time unlocks new classes. Mercenaries of those classes then join recruitment, and the odds within the same rarity are divided again. In the tables, &quot;Start&quot; is when you begin the game and &quot;All&quot; is when every class is unlocked.</p>
+<p>Odds are rounded to six decimal places.</p>
+<h2>Hiring Contract</h2>
+<p>Owned ones join again with new traits<br>Rare or better guaranteed within 10 draws</p>
+<h3>Base odds</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/contract_common/base/common"><td>Common</td><td>57%</td><td>7</td><td>8.142857%</td><td>39</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/base/uncommon"><td>Uncommon</td><td>30%</td><td>3</td><td>10%</td><td>18</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/base/rare"><td>Rare</td><td>10%</td><td>4</td><td>2.5%</td><td>31</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/base/epic"><td>Epic</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>Guaranteed draw 10</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/contract_common/pity/rare"><td>Rare</td><td>76.923077%</td><td>4</td><td>19.230769%</td><td>31</td><td>2.48139%</td></tr>
+<tr data-row="en/contract_common/pity/epic"><td>Epic</td><td>23.076923%</td><td>4</td><td>5.769231%</td><td>26</td><td>0.887574%</td></tr>
+</table></div>
+<h3>Odds by mercenary</h3>
+<div class="scroll"><table>
+<tr><th>Mercenary</th><th>Class</th><th>Rarity</th><th>Recruitable</th><th>Start</th><th>All</th></tr>
+<tr data-row="en/contract_common/merc/merc_brann"><td>Brann</td><td>Knight</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_odile"><td>Odile</td><td>Priest</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_kestrel"><td>Kestrel</td><td>Elementalist</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_pell"><td>Pell</td><td>Swordsman</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tobin"><td>Tobin</td><td>Bard</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_hanna"><td>Hanna</td><td>Archer</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_godwin"><td>Godwin</td><td>Shieldbearer</td><td>Common</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ursa"><td>Ursa</td><td>Berserker</td><td>Common</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ren"><td>Ren</td><td>Lancer</td><td>Common</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_nia"><td>Nia</td><td>Assassin</td><td>Common</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tal"><td>Tal</td><td>Monk</td><td>Common</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_petra"><td>Petra</td><td>Crossbowman</td><td>Common</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_jasper"><td>Jasper</td><td>Gunner</td><td>Common</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_lina"><td>Lina</td><td>Summoner</td><td>Common</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_morg"><td>Morg</td><td>Necromancer</td><td>Common</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_fern"><td>Fern</td><td>Druid</td><td>Common</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_bea"><td>Bea</td><td>Cleric</td><td>Common</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_pip"><td>Pip</td><td>Alchemist</td><td>Common</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tui"><td>Tui</td><td>Shaman</td><td>Common</td><td>After winning Slag Colossus</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_elden"><td>Elden</td><td>Paladin</td><td>Common</td><td>After winning The Delve Heart</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_kira"><td>Kira</td><td>Spellblade</td><td>Common</td><td>After winning Slag Colossus</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_brom"><td>Brom</td><td>Runesmith</td><td>Common</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_vesna"><td>Vesna</td><td>Inquisitor</td><td>Common</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_moss"><td>Moss</td><td>Sporeweaver</td><td>Common</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tick"><td>Tick</td><td>Chronomancer</td><td>Common</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_garr"><td>Garr</td><td>Beastmaster</td><td>Common</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_bolt"><td>Bolt</td><td>Engineer</td><td>Common</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_lilia"><td>Lilia</td><td>Dancer</td><td>Common</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_crow"><td>Crow</td><td>Reaper</td><td>Common</td><td>After winning Throne of the Frost King</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_zephyr"><td>Zephyr</td><td>Stormcaller</td><td>Common</td><td>After winning Storm Engine Room</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_oakley"><td>Oakley</td><td>Rootwarden</td><td>Common</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_gunnar"><td>Gunnar</td><td>Halberdier</td><td>Common</td><td>From the start</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_wren"><td>Wren</td><td>Falconer</td><td>Common</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_sage"><td>Sage</td><td>Herbalist</td><td>Common</td><td>After winning The Bellwarden</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_rafe"><td>Rafe</td><td>Duelist</td><td>Common</td><td>After winning The Bellwarden</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_flint"><td>Flint</td><td>Geomancer</td><td>Common</td><td>After winning Thornback Matriarch</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_hazel"><td>Hazel</td><td>Trapper</td><td>Common</td><td>After winning Thornback Matriarch</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_aldo"><td>Aldo</td><td>War Priest</td><td>Common</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_nyx"><td>Nyx</td><td>Voidcaller</td><td>Common</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ysolde"><td>Ysolde</td><td>Warlock</td><td>Uncommon</td><td>From the start</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_corvin"><td>Corvin</td><td>Knight</td><td>Uncommon</td><td>From the start</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_juno"><td>Juno</td><td>Bard</td><td>Uncommon</td><td>From the start</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_marta"><td>Marta</td><td>Shieldbearer</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_hagen"><td>Hagen</td><td>Berserker</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_orel"><td>Orel</td><td>Lancer</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_silas"><td>Silas</td><td>Assassin</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_miho"><td>Miho</td><td>Monk</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_rolf"><td>Rolf</td><td>Crossbowman</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_rowen"><td>Rowen</td><td>Gunner</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_emon"><td>Emon</td><td>Summoner</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_vien"><td>Vien</td><td>Necromancer</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_vail"><td>Vail</td><td>Druid</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_lucian"><td>Lucian</td><td>Cleric</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_cray"><td>Cray</td><td>Alchemist</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_karo"><td>Karo</td><td>Shaman</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_rosalyn"><td>Rosalyn</td><td>Paladin</td><td>Uncommon</td><td>After winning The Delve Heart</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_drake"><td>Drake</td><td>Spellblade</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="en/contract_common/merc/merc_mirela"><td>Mirela</td><td>Priest</td><td>Rare</td><td>From the start</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_aldric"><td>Aldric</td><td>Swordsman</td><td>Rare</td><td>From the start</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_bern"><td>Bern</td><td>Shieldbearer</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_brigit"><td>Brigit</td><td>Berserker</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_cassia"><td>Cassia</td><td>Lancer</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_doran"><td>Doran</td><td>Monk</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_iven"><td>Iven</td><td>Crossbowman</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_felix"><td>Felix</td><td>Gunner</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_elm"><td>Elm</td><td>Druid</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_agatha"><td>Agatha</td><td>Cleric</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_nerissa"><td>Nerissa</td><td>Alchemist</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_yara"><td>Yara</td><td>Shaman</td><td>Rare</td><td>After winning Slag Colossus</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_nox"><td>Nox</td><td>Warlock</td><td>Rare</td><td>From the start</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_hulda"><td>Hulda</td><td>Runesmith</td><td>Rare</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_aurel"><td>Aurel</td><td>Inquisitor</td><td>Rare</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_fennel"><td>Fennel</td><td>Sporeweaver</td><td>Rare</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_orrin"><td>Orrin</td><td>Chronomancer</td><td>Rare</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_rhea"><td>Rhea</td><td>Beastmaster</td><td>Rare</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_nixie"><td>Nixie</td><td>Engineer</td><td>Rare</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_sora"><td>Sora</td><td>Dancer</td><td>Rare</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_morrow"><td>Morrow</td><td>Reaper</td><td>Rare</td><td>After winning Throne of the Frost King</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tamsin"><td>Tamsin</td><td>Stormcaller</td><td>Rare</td><td>After winning Storm Engine Room</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_bramble"><td>Bramble</td><td>Rootwarden</td><td>Rare</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ottilie"><td>Ottilie</td><td>Halberdier</td><td>Rare</td><td>From the start</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_kito"><td>Kito</td><td>Falconer</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_linden"><td>Linden</td><td>Herbalist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_estelle"><td>Estelle</td><td>Duelist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_tessa"><td>Tessa</td><td>Geomancer</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_burke"><td>Burke</td><td>Trapper</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_helga"><td>Helga</td><td>War Priest</td><td>Rare</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_umbra"><td>Umbra</td><td>Voidcaller</td><td>Rare</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="en/contract_common/merc/merc_sefa"><td>Sefa</td><td>Elementalist</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_vesper"><td>Vesper</td><td>Assassin</td><td>Epic</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_selene"><td>Selene</td><td>Summoner</td><td>Epic</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_astrid"><td>Astrid</td><td>Necromancer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_gareth"><td>Gareth</td><td>Paladin</td><td>Epic</td><td>After winning The Delve Heart</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_isidor"><td>Isidor</td><td>Spellblade</td><td>Epic</td><td>After winning Slag Colossus</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ciel"><td>Ciel</td><td>Archer</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_seraphine"><td>Seraphine</td><td>Priest</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_torvik"><td>Torvik</td><td>Runesmith</td><td>Epic</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ilse"><td>Ilse</td><td>Inquisitor</td><td>Epic</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_myra"><td>Myra</td><td>Sporeweaver</td><td>Epic</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_eon"><td>Eon</td><td>Chronomancer</td><td>Epic</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_fang"><td>Fang</td><td>Beastmaster</td><td>Epic</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_gideon"><td>Gideon</td><td>Engineer</td><td>Epic</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_zahra"><td>Zahra</td><td>Dancer</td><td>Epic</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_vale"><td>Vale</td><td>Reaper</td><td>Epic</td><td>After winning Throne of the Frost King</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_raiden"><td>Raiden</td><td>Stormcaller</td><td>Epic</td><td>After winning Storm Engine Room</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_thorne"><td>Thorne</td><td>Rootwarden</td><td>Epic</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ragnar"><td>Ragnar</td><td>Halberdier</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_aerin"><td>Aerin</td><td>Falconer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_marigold"><td>Marigold</td><td>Herbalist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_dante"><td>Dante</td><td>Duelist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_basalt"><td>Basalt</td><td>Geomancer</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_snare"><td>Snare</td><td>Trapper</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_cassius"><td>Cassius</td><td>War Priest</td><td>Epic</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/contract_common/merc/merc_ozric"><td>Ozric</td><td>Voidcaller</td><td>Epic</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>Named Contract</h2>
+<p>This contract draws 3 different mercenaries as candidates and you choose one of them. The tables below show the odds for the first candidate. The next candidates are drawn with the same odds, and if a mercenary already shown comes up, the draw is repeated until a different one appears.</p>
+<p>Owned ones join again with new traits</p>
+<h3>Base odds for the first candidate</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/contract_select/base/uncommon"><td>Uncommon</td><td>60%</td><td>3</td><td>20%</td><td>18</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/base/rare"><td>Rare</td><td>35%</td><td>4</td><td>8.75%</td><td>31</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/base/epic"><td>Epic</td><td>5%</td><td>4</td><td>1.25%</td><td>26</td><td>0.192308%</td></tr>
+</table></div>
+<h3>Odds by mercenary</h3>
+<div class="scroll"><table>
+<tr><th>Mercenary</th><th>Class</th><th>Rarity</th><th>Recruitable</th><th>Start</th><th>All</th></tr>
+<tr data-row="en/contract_select/merc/merc_ysolde"><td>Ysolde</td><td>Warlock</td><td>Uncommon</td><td>From the start</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_corvin"><td>Corvin</td><td>Knight</td><td>Uncommon</td><td>From the start</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_juno"><td>Juno</td><td>Bard</td><td>Uncommon</td><td>From the start</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_marta"><td>Marta</td><td>Shieldbearer</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_hagen"><td>Hagen</td><td>Berserker</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_orel"><td>Orel</td><td>Lancer</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_silas"><td>Silas</td><td>Assassin</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_miho"><td>Miho</td><td>Monk</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_rolf"><td>Rolf</td><td>Crossbowman</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_rowen"><td>Rowen</td><td>Gunner</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_emon"><td>Emon</td><td>Summoner</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_vien"><td>Vien</td><td>Necromancer</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_vail"><td>Vail</td><td>Druid</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_lucian"><td>Lucian</td><td>Cleric</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_cray"><td>Cray</td><td>Alchemist</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_karo"><td>Karo</td><td>Shaman</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_rosalyn"><td>Rosalyn</td><td>Paladin</td><td>Uncommon</td><td>After winning The Delve Heart</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_drake"><td>Drake</td><td>Spellblade</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="en/contract_select/merc/merc_mirela"><td>Mirela</td><td>Priest</td><td>Rare</td><td>From the start</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_aldric"><td>Aldric</td><td>Swordsman</td><td>Rare</td><td>From the start</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_bern"><td>Bern</td><td>Shieldbearer</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_brigit"><td>Brigit</td><td>Berserker</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_cassia"><td>Cassia</td><td>Lancer</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_doran"><td>Doran</td><td>Monk</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_iven"><td>Iven</td><td>Crossbowman</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_felix"><td>Felix</td><td>Gunner</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_elm"><td>Elm</td><td>Druid</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_agatha"><td>Agatha</td><td>Cleric</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_nerissa"><td>Nerissa</td><td>Alchemist</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_yara"><td>Yara</td><td>Shaman</td><td>Rare</td><td>After winning Slag Colossus</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_nox"><td>Nox</td><td>Warlock</td><td>Rare</td><td>From the start</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_hulda"><td>Hulda</td><td>Runesmith</td><td>Rare</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_aurel"><td>Aurel</td><td>Inquisitor</td><td>Rare</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_fennel"><td>Fennel</td><td>Sporeweaver</td><td>Rare</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_orrin"><td>Orrin</td><td>Chronomancer</td><td>Rare</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_rhea"><td>Rhea</td><td>Beastmaster</td><td>Rare</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_nixie"><td>Nixie</td><td>Engineer</td><td>Rare</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_sora"><td>Sora</td><td>Dancer</td><td>Rare</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_morrow"><td>Morrow</td><td>Reaper</td><td>Rare</td><td>After winning Throne of the Frost King</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_tamsin"><td>Tamsin</td><td>Stormcaller</td><td>Rare</td><td>After winning Storm Engine Room</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_bramble"><td>Bramble</td><td>Rootwarden</td><td>Rare</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_ottilie"><td>Ottilie</td><td>Halberdier</td><td>Rare</td><td>From the start</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_kito"><td>Kito</td><td>Falconer</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_linden"><td>Linden</td><td>Herbalist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_estelle"><td>Estelle</td><td>Duelist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_tessa"><td>Tessa</td><td>Geomancer</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_burke"><td>Burke</td><td>Trapper</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_helga"><td>Helga</td><td>War Priest</td><td>Rare</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_umbra"><td>Umbra</td><td>Voidcaller</td><td>Rare</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="en/contract_select/merc/merc_sefa"><td>Sefa</td><td>Elementalist</td><td>Epic</td><td>From the start</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_vesper"><td>Vesper</td><td>Assassin</td><td>Epic</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_selene"><td>Selene</td><td>Summoner</td><td>Epic</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_astrid"><td>Astrid</td><td>Necromancer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_gareth"><td>Gareth</td><td>Paladin</td><td>Epic</td><td>After winning The Delve Heart</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_isidor"><td>Isidor</td><td>Spellblade</td><td>Epic</td><td>After winning Slag Colossus</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_ciel"><td>Ciel</td><td>Archer</td><td>Epic</td><td>From the start</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_seraphine"><td>Seraphine</td><td>Priest</td><td>Epic</td><td>From the start</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_torvik"><td>Torvik</td><td>Runesmith</td><td>Epic</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_ilse"><td>Ilse</td><td>Inquisitor</td><td>Epic</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_myra"><td>Myra</td><td>Sporeweaver</td><td>Epic</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_eon"><td>Eon</td><td>Chronomancer</td><td>Epic</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_fang"><td>Fang</td><td>Beastmaster</td><td>Epic</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_gideon"><td>Gideon</td><td>Engineer</td><td>Epic</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_zahra"><td>Zahra</td><td>Dancer</td><td>Epic</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_vale"><td>Vale</td><td>Reaper</td><td>Epic</td><td>After winning Throne of the Frost King</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_raiden"><td>Raiden</td><td>Stormcaller</td><td>Epic</td><td>After winning Storm Engine Room</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_thorne"><td>Thorne</td><td>Rootwarden</td><td>Epic</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_ragnar"><td>Ragnar</td><td>Halberdier</td><td>Epic</td><td>From the start</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_aerin"><td>Aerin</td><td>Falconer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_marigold"><td>Marigold</td><td>Herbalist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_dante"><td>Dante</td><td>Duelist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_basalt"><td>Basalt</td><td>Geomancer</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_snare"><td>Snare</td><td>Trapper</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_cassius"><td>Cassius</td><td>War Priest</td><td>Epic</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="en/contract_select/merc/merc_ozric"><td>Ozric</td><td>Voidcaller</td><td>Epic</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>0.192308%</td></tr>
+</table></div>
+<h2>Fine Recruitment</h2>
+<p>Owned ones join again with new traits<br>Rare or better guaranteed within 10 draws<br>Epic guaranteed within 50 draws</p>
+<h3>Base odds</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/premium_standard/base/uncommon"><td>Uncommon</td><td>67%</td><td>3</td><td>22.333333%</td><td>18</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/base/rare"><td>Rare</td><td>30%</td><td>4</td><td>7.5%</td><td>31</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/base/epic"><td>Epic</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>Guaranteed draw 10</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/premium_standard/pity/rare"><td>Rare</td><td>90.909091%</td><td>4</td><td>22.727273%</td><td>31</td><td>2.932551%</td></tr>
+<tr data-row="en/premium_standard/pity/epic"><td>Epic</td><td>9.090909%</td><td>4</td><td>2.272727%</td><td>26</td><td>0.34965%</td></tr>
+</table></div>
+<h3>Guaranteed draw 50</h3>
+<div class="scroll"><table>
+<tr><th>Rarity</th><th>Rarity odds</th><th>Mercenaries (Start)</th><th>Odds of one mercenary (Start)</th><th>Mercenaries (All)</th><th>Odds of one mercenary (All)</th></tr>
+<tr data-row="en/premium_standard/ceiling/epic"><td>Epic</td><td>100%</td><td>4</td><td>25%</td><td>26</td><td>3.846154%</td></tr>
+</table></div>
+<h3>Odds by mercenary</h3>
+<div class="scroll"><table>
+<tr><th>Mercenary</th><th>Class</th><th>Rarity</th><th>Recruitable</th><th>Start</th><th>All</th></tr>
+<tr data-row="en/premium_standard/merc/merc_ysolde"><td>Ysolde</td><td>Warlock</td><td>Uncommon</td><td>From the start</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_corvin"><td>Corvin</td><td>Knight</td><td>Uncommon</td><td>From the start</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_juno"><td>Juno</td><td>Bard</td><td>Uncommon</td><td>From the start</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_marta"><td>Marta</td><td>Shieldbearer</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_hagen"><td>Hagen</td><td>Berserker</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_orel"><td>Orel</td><td>Lancer</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_silas"><td>Silas</td><td>Assassin</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_miho"><td>Miho</td><td>Monk</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_rolf"><td>Rolf</td><td>Crossbowman</td><td>Uncommon</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_rowen"><td>Rowen</td><td>Gunner</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_emon"><td>Emon</td><td>Summoner</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_vien"><td>Vien</td><td>Necromancer</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_vail"><td>Vail</td><td>Druid</td><td>Uncommon</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_lucian"><td>Lucian</td><td>Cleric</td><td>Uncommon</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_cray"><td>Cray</td><td>Alchemist</td><td>Uncommon</td><td>After winning Foundry Golem Works</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_karo"><td>Karo</td><td>Shaman</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_rosalyn"><td>Rosalyn</td><td>Paladin</td><td>Uncommon</td><td>After winning The Delve Heart</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_drake"><td>Drake</td><td>Spellblade</td><td>Uncommon</td><td>After winning Slag Colossus</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_mirela"><td>Mirela</td><td>Priest</td><td>Rare</td><td>From the start</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_aldric"><td>Aldric</td><td>Swordsman</td><td>Rare</td><td>From the start</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_bern"><td>Bern</td><td>Shieldbearer</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_brigit"><td>Brigit</td><td>Berserker</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_cassia"><td>Cassia</td><td>Lancer</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_doran"><td>Doran</td><td>Monk</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_iven"><td>Iven</td><td>Crossbowman</td><td>Rare</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_felix"><td>Felix</td><td>Gunner</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_elm"><td>Elm</td><td>Druid</td><td>Rare</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_agatha"><td>Agatha</td><td>Cleric</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_nerissa"><td>Nerissa</td><td>Alchemist</td><td>Rare</td><td>After winning Foundry Golem Works</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_yara"><td>Yara</td><td>Shaman</td><td>Rare</td><td>After winning Slag Colossus</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_nox"><td>Nox</td><td>Warlock</td><td>Rare</td><td>From the start</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_hulda"><td>Hulda</td><td>Runesmith</td><td>Rare</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_aurel"><td>Aurel</td><td>Inquisitor</td><td>Rare</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_fennel"><td>Fennel</td><td>Sporeweaver</td><td>Rare</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_orrin"><td>Orrin</td><td>Chronomancer</td><td>Rare</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_rhea"><td>Rhea</td><td>Beastmaster</td><td>Rare</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_nixie"><td>Nixie</td><td>Engineer</td><td>Rare</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_sora"><td>Sora</td><td>Dancer</td><td>Rare</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_morrow"><td>Morrow</td><td>Reaper</td><td>Rare</td><td>After winning Throne of the Frost King</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_tamsin"><td>Tamsin</td><td>Stormcaller</td><td>Rare</td><td>After winning Storm Engine Room</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_bramble"><td>Bramble</td><td>Rootwarden</td><td>Rare</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_ottilie"><td>Ottilie</td><td>Halberdier</td><td>Rare</td><td>From the start</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_kito"><td>Kito</td><td>Falconer</td><td>Rare</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_linden"><td>Linden</td><td>Herbalist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_estelle"><td>Estelle</td><td>Duelist</td><td>Rare</td><td>After winning The Bellwarden</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_tessa"><td>Tessa</td><td>Geomancer</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_burke"><td>Burke</td><td>Trapper</td><td>Rare</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_helga"><td>Helga</td><td>War Priest</td><td>Rare</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_umbra"><td>Umbra</td><td>Voidcaller</td><td>Rare</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_sefa"><td>Sefa</td><td>Elementalist</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_vesper"><td>Vesper</td><td>Assassin</td><td>Epic</td><td>After winning Old Tusk&#x27;s Burrow</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_selene"><td>Selene</td><td>Summoner</td><td>Epic</td><td>After winning Nest of the Mother Cap</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_astrid"><td>Astrid</td><td>Necromancer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_gareth"><td>Gareth</td><td>Paladin</td><td>Epic</td><td>After winning The Delve Heart</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_isidor"><td>Isidor</td><td>Spellblade</td><td>Epic</td><td>After winning Slag Colossus</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_ciel"><td>Ciel</td><td>Archer</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_seraphine"><td>Seraphine</td><td>Priest</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_torvik"><td>Torvik</td><td>Runesmith</td><td>Epic</td><td>After winning Hall of the Prism Colossus</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_ilse"><td>Ilse</td><td>Inquisitor</td><td>Epic</td><td>After winning Altar of the Pyre Bishop</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_myra"><td>Myra</td><td>Sporeweaver</td><td>Epic</td><td>After winning Nest of the Sporefall Queen</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_eon"><td>Eon</td><td>Chronomancer</td><td>Epic</td><td>After winning Reading Room of the Archive Keeper</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_fang"><td>Fang</td><td>Beastmaster</td><td>Epic</td><td>After winning Den of the Great Burrower</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_gideon"><td>Gideon</td><td>Engineer</td><td>Epic</td><td>After winning Door of the Vault Automaton</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_zahra"><td>Zahra</td><td>Dancer</td><td>Epic</td><td>After winning Lair of the Molten Wyrm</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_vale"><td>Vale</td><td>Reaper</td><td>Epic</td><td>After winning Throne of the Frost King</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_raiden"><td>Raiden</td><td>Stormcaller</td><td>Epic</td><td>After winning Storm Engine Room</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_thorne"><td>Thorne</td><td>Rootwarden</td><td>Epic</td><td>After winning Abyss of the Elder Root King</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_ragnar"><td>Ragnar</td><td>Halberdier</td><td>Epic</td><td>From the start</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_aerin"><td>Aerin</td><td>Falconer</td><td>Epic</td><td>After winning Warden of the Drowned Vault</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_marigold"><td>Marigold</td><td>Herbalist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_dante"><td>Dante</td><td>Duelist</td><td>Epic</td><td>After winning The Bellwarden</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_basalt"><td>Basalt</td><td>Geomancer</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_snare"><td>Snare</td><td>Trapper</td><td>Epic</td><td>After winning Thornback Matriarch</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_cassius"><td>Cassius</td><td>War Priest</td><td>Epic</td><td>After winning Court of the Garden Mother</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="en/premium_standard/merc/merc_ozric"><td>Ozric</td><td>Voidcaller</td><td>Epic</td><td>After winning Sea of the Bone Leviathan</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>Odds change history</h2>
+<h3>Version 2, 2026-12-11</h3>
+<ul>
+<li>Hiring Contract Common 60% → 57%</li>
+<li>Hiring Contract Rare 9% → 10%</li>
+<li>Hiring Contract Epic 1% → 3%</li>
+<li>Fine Recruitment Uncommon 67% (new)</li>
+<li>Fine Recruitment Rare 30% (new)</li>
+<li>Fine Recruitment Epic 3% (new)</li>
+</ul>
+<h3>Version 1, 2026-12-09</h3>
+<ul>
+<li>Hiring Contract Common 60% (new)</li>
+<li>Hiring Contract Uncommon 30% (new)</li>
+<li>Hiring Contract Rare 9% (new)</li>
+<li>Hiring Contract Epic 1% (new)</li>
+<li>Named Contract Uncommon 60% (new)</li>
+<li>Named Contract Rare 35% (new)</li>
+<li>Named Contract Epic 5% (new)</li>
+</ul>
+<h2>Contact</h2>
+<p><a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a></p>
+</section>
+<section id="ja" lang="ja">
+<h1>傭兵アジト 確率情報</h1>
+<p class="muted">ver.2 2026-12-11<br><a href="#ko">한국어</a>, <a href="#en">English</a>, <a href="#zh-Hant">繁體中文</a></p>
+<p>傭兵の募集に使う契約書と上級募集の確率です。ゲーム内の募集画面にある「確率情報」と同じ値です。</p>
+<p>まずレアリティを決め、そのレアリティで現在募集に出る傭兵の中から1人を同じ確率で選びます。遠征に初めて勝利すると新しい職業が解放され、その職業の傭兵も募集に出るようになり、同じレアリティ内の確率を再計算します。表の「開始時」はゲームを始めたとき、「全解放」はすべての職業が解放されたときの値です。</p>
+<p>確率は小数点以下第6位までに四捨五入しています。</p>
+<h2>傭兵契約書</h2>
+<p>所持済みの傭兵も新しい特性で加わります<br>10回以内にレア以上確定</p>
+<h3>基本確率</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/contract_common/base/common"><td>コモン</td><td>57%</td><td>7</td><td>8.142857%</td><td>39</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/base/uncommon"><td>アンコモン</td><td>30%</td><td>3</td><td>10%</td><td>18</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/base/rare"><td>レア</td><td>10%</td><td>4</td><td>2.5%</td><td>31</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/base/epic"><td>エピック</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>10回目の確定</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/contract_common/pity/rare"><td>レア</td><td>76.923077%</td><td>4</td><td>19.230769%</td><td>31</td><td>2.48139%</td></tr>
+<tr data-row="ja/contract_common/pity/epic"><td>エピック</td><td>23.076923%</td><td>4</td><td>5.769231%</td><td>26</td><td>0.887574%</td></tr>
+</table></div>
+<h3>傭兵別確率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>レアリティ</th><th>募集に出る時期</th><th>開始時</th><th>全解放</th></tr>
+<tr data-row="ja/contract_common/merc/merc_brann"><td>ブラン</td><td>騎士</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_odile"><td>オディル</td><td>司祭</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_kestrel"><td>ケストレル</td><td>元素術士</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_pell"><td>ペル</td><td>剣士</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tobin"><td>トビン</td><td>吟遊詩人</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_hanna"><td>ハンナ</td><td>弓手</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_godwin"><td>ゴドウィン</td><td>盾兵</td><td>コモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ursa"><td>ウルサ</td><td>狂戦士</td><td>コモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ren"><td>レン</td><td>槍兵</td><td>コモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_nia"><td>ニア</td><td>暗殺者</td><td>コモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tal"><td>タル</td><td>武闘家</td><td>コモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_petra"><td>ペトラ</td><td>弩兵</td><td>コモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_jasper"><td>ジャスパー</td><td>銃士</td><td>コモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_lina"><td>リナ</td><td>召喚術師</td><td>コモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_morg"><td>モルグ</td><td>ネクロマンサー</td><td>コモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_fern"><td>ファーン</td><td>ドルイド</td><td>コモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_bea"><td>ベア</td><td>聖職者</td><td>コモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_pip"><td>ピップ</td><td>錬金術師</td><td>コモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tui"><td>トゥイ</td><td>呪術師</td><td>コモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_elden"><td>エルデン</td><td>聖騎士</td><td>コモン</td><td>坑道の心臓の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_kira"><td>キラ</td><td>魔剣士</td><td>コモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_brom"><td>ブロム</td><td>ルーン鍛冶師</td><td>コモン</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_vesna"><td>ヴェスナ</td><td>審問官</td><td>コモン</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_moss"><td>モス</td><td>胞子術師</td><td>コモン</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tick"><td>ティック</td><td>時間術師</td><td>コモン</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_garr"><td>ガル</td><td>調教師</td><td>コモン</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_bolt"><td>ボルト</td><td>技術者</td><td>コモン</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_lilia"><td>リリア</td><td>舞姫</td><td>コモン</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_crow"><td>クロウ</td><td>死神</td><td>コモン</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_zephyr"><td>ゼファー</td><td>嵐術師</td><td>コモン</td><td>嵐の機関室の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_oakley"><td>オークリー</td><td>根守</td><td>コモン</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_gunnar"><td>グンナル</td><td>鉾槍兵</td><td>コモン</td><td>最初から</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_wren"><td>レン</td><td>鷹匠</td><td>コモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_sage"><td>セイジ</td><td>薬草師</td><td>コモン</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_rafe"><td>レイフ</td><td>決闘士</td><td>コモン</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_flint"><td>フリント</td><td>地脈術士</td><td>コモン</td><td>棘背の女王の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_hazel"><td>ヘイゼル</td><td>罠師</td><td>コモン</td><td>棘背の女王の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_aldo"><td>アルド</td><td>戦闘司祭</td><td>コモン</td><td>庭の母の庭の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_nyx"><td>ニクス</td><td>虚空術士</td><td>コモン</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ysolde"><td>イゾルデ</td><td>黒魔術師</td><td>アンコモン</td><td>最初から</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_corvin"><td>コルビン</td><td>騎士</td><td>アンコモン</td><td>最初から</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_juno"><td>ジュノ</td><td>吟遊詩人</td><td>アンコモン</td><td>最初から</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_marta"><td>マルタ</td><td>盾兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_hagen"><td>ハーゲン</td><td>狂戦士</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_orel"><td>オレル</td><td>槍兵</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_silas"><td>サイラス</td><td>暗殺者</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_miho"><td>ミホ</td><td>武闘家</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_rolf"><td>ロルフ</td><td>弩兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_rowen"><td>ロウェン</td><td>銃士</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_emon"><td>エモン</td><td>召喚術師</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_vien"><td>ビエン</td><td>ネクロマンサー</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_vail"><td>ヴェイル</td><td>ドルイド</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_lucian"><td>ルシアン</td><td>聖職者</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_cray"><td>クレイ</td><td>錬金術師</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_karo"><td>カロ</td><td>呪術師</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_rosalyn"><td>ロザリン</td><td>聖騎士</td><td>アンコモン</td><td>坑道の心臓の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_drake"><td>ドレイク</td><td>魔剣士</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_mirela"><td>ミレラ</td><td>司祭</td><td>レア</td><td>最初から</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_aldric"><td>アルドリック</td><td>剣士</td><td>レア</td><td>最初から</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_bern"><td>ベルン</td><td>盾兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_brigit"><td>ブリギット</td><td>狂戦士</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_cassia"><td>カシア</td><td>槍兵</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_doran"><td>ドラン</td><td>武闘家</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_iven"><td>イベン</td><td>弩兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_felix"><td>フェリックス</td><td>銃士</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_elm"><td>エルム</td><td>ドルイド</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_agatha"><td>アガタ</td><td>聖職者</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_nerissa"><td>ネリッサ</td><td>錬金術師</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_yara"><td>ヤラ</td><td>呪術師</td><td>レア</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_nox"><td>ノックス</td><td>黒魔術師</td><td>レア</td><td>最初から</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_hulda"><td>フルダ</td><td>ルーン鍛冶師</td><td>レア</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_aurel"><td>アウレル</td><td>審問官</td><td>レア</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_fennel"><td>フェネル</td><td>胞子術師</td><td>レア</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_orrin"><td>オリン</td><td>時間術師</td><td>レア</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_rhea"><td>レア</td><td>調教師</td><td>レア</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_nixie"><td>ニクシー</td><td>技術者</td><td>レア</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_sora"><td>ソラ</td><td>舞姫</td><td>レア</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_morrow"><td>モロー</td><td>死神</td><td>レア</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tamsin"><td>タムシン</td><td>嵐術師</td><td>レア</td><td>嵐の機関室の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_bramble"><td>ブランブル</td><td>根守</td><td>レア</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ottilie"><td>オティリー</td><td>鉾槍兵</td><td>レア</td><td>最初から</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_kito"><td>キト</td><td>鷹匠</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_linden"><td>リンデン</td><td>薬草師</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_estelle"><td>エステル</td><td>決闘士</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_tessa"><td>テッサ</td><td>地脈術士</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_burke"><td>バーク</td><td>罠師</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_helga"><td>ヘルガ</td><td>戦闘司祭</td><td>レア</td><td>庭の母の庭の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_umbra"><td>ウンブラ</td><td>虚空術士</td><td>レア</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_sefa"><td>セファ</td><td>元素術士</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_vesper"><td>ベスパー</td><td>暗殺者</td><td>エピック</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_selene"><td>セレネ</td><td>召喚術師</td><td>エピック</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_astrid"><td>アストリッド</td><td>ネクロマンサー</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_gareth"><td>ガレス</td><td>聖騎士</td><td>エピック</td><td>坑道の心臓の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_isidor"><td>イシドール</td><td>魔剣士</td><td>エピック</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ciel"><td>シエル</td><td>弓手</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_seraphine"><td>セラフィン</td><td>司祭</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_torvik"><td>トルヴィク</td><td>ルーン鍛冶師</td><td>エピック</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ilse"><td>イルゼ</td><td>審問官</td><td>エピック</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_myra"><td>マイラ</td><td>胞子術師</td><td>エピック</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_eon"><td>イオン</td><td>時間術師</td><td>エピック</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_fang"><td>ファング</td><td>調教師</td><td>エピック</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_gideon"><td>ギディオン</td><td>技術者</td><td>エピック</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_zahra"><td>ザーラ</td><td>舞姫</td><td>エピック</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_vale"><td>ヴェイル</td><td>死神</td><td>エピック</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_raiden"><td>ライデン</td><td>嵐術師</td><td>エピック</td><td>嵐の機関室の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_thorne"><td>ソーン</td><td>根守</td><td>エピック</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ragnar"><td>ラグナル</td><td>鉾槍兵</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_aerin"><td>エリン</td><td>鷹匠</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_marigold"><td>マリーゴールド</td><td>薬草師</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_dante"><td>ダンテ</td><td>決闘士</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_basalt"><td>バサルト</td><td>地脈術士</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_snare"><td>スネア</td><td>罠師</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_cassius"><td>カシウス</td><td>戦闘司祭</td><td>エピック</td><td>庭の母の庭の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/contract_common/merc/merc_ozric"><td>オズリック</td><td>虚空術士</td><td>エピック</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>指名契約書</h2>
+<p>異なる傭兵3人を候補として抽選し、その中から1人を選ぶ契約書です。下の表は1番目の候補の確率です。次の候補も同じ確率で抽選し、すでに出た傭兵が選ばれた場合は、別の傭兵が出るまで抽選し直します。</p>
+<p>所持済みの傭兵も新しい特性で加わります</p>
+<h3>1番目の候補の抽選基本確率</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/contract_select/base/uncommon"><td>アンコモン</td><td>60%</td><td>3</td><td>20%</td><td>18</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/base/rare"><td>レア</td><td>35%</td><td>4</td><td>8.75%</td><td>31</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/base/epic"><td>エピック</td><td>5%</td><td>4</td><td>1.25%</td><td>26</td><td>0.192308%</td></tr>
+</table></div>
+<h3>傭兵別確率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>レアリティ</th><th>募集に出る時期</th><th>開始時</th><th>全解放</th></tr>
+<tr data-row="ja/contract_select/merc/merc_ysolde"><td>イゾルデ</td><td>黒魔術師</td><td>アンコモン</td><td>最初から</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_corvin"><td>コルビン</td><td>騎士</td><td>アンコモン</td><td>最初から</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_juno"><td>ジュノ</td><td>吟遊詩人</td><td>アンコモン</td><td>最初から</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_marta"><td>マルタ</td><td>盾兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_hagen"><td>ハーゲン</td><td>狂戦士</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_orel"><td>オレル</td><td>槍兵</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_silas"><td>サイラス</td><td>暗殺者</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_miho"><td>ミホ</td><td>武闘家</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_rolf"><td>ロルフ</td><td>弩兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_rowen"><td>ロウェン</td><td>銃士</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_emon"><td>エモン</td><td>召喚術師</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_vien"><td>ビエン</td><td>ネクロマンサー</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_vail"><td>ヴェイル</td><td>ドルイド</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_lucian"><td>ルシアン</td><td>聖職者</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_cray"><td>クレイ</td><td>錬金術師</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_karo"><td>カロ</td><td>呪術師</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_rosalyn"><td>ロザリン</td><td>聖騎士</td><td>アンコモン</td><td>坑道の心臓の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_drake"><td>ドレイク</td><td>魔剣士</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_mirela"><td>ミレラ</td><td>司祭</td><td>レア</td><td>最初から</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_aldric"><td>アルドリック</td><td>剣士</td><td>レア</td><td>最初から</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_bern"><td>ベルン</td><td>盾兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_brigit"><td>ブリギット</td><td>狂戦士</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_cassia"><td>カシア</td><td>槍兵</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_doran"><td>ドラン</td><td>武闘家</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_iven"><td>イベン</td><td>弩兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_felix"><td>フェリックス</td><td>銃士</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_elm"><td>エルム</td><td>ドルイド</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_agatha"><td>アガタ</td><td>聖職者</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_nerissa"><td>ネリッサ</td><td>錬金術師</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_yara"><td>ヤラ</td><td>呪術師</td><td>レア</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_nox"><td>ノックス</td><td>黒魔術師</td><td>レア</td><td>最初から</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_hulda"><td>フルダ</td><td>ルーン鍛冶師</td><td>レア</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_aurel"><td>アウレル</td><td>審問官</td><td>レア</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_fennel"><td>フェネル</td><td>胞子術師</td><td>レア</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_orrin"><td>オリン</td><td>時間術師</td><td>レア</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_rhea"><td>レア</td><td>調教師</td><td>レア</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_nixie"><td>ニクシー</td><td>技術者</td><td>レア</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_sora"><td>ソラ</td><td>舞姫</td><td>レア</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_morrow"><td>モロー</td><td>死神</td><td>レア</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_tamsin"><td>タムシン</td><td>嵐術師</td><td>レア</td><td>嵐の機関室の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_bramble"><td>ブランブル</td><td>根守</td><td>レア</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_ottilie"><td>オティリー</td><td>鉾槍兵</td><td>レア</td><td>最初から</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_kito"><td>キト</td><td>鷹匠</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_linden"><td>リンデン</td><td>薬草師</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_estelle"><td>エステル</td><td>決闘士</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_tessa"><td>テッサ</td><td>地脈術士</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_burke"><td>バーク</td><td>罠師</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_helga"><td>ヘルガ</td><td>戦闘司祭</td><td>レア</td><td>庭の母の庭の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_umbra"><td>ウンブラ</td><td>虚空術士</td><td>レア</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_sefa"><td>セファ</td><td>元素術士</td><td>エピック</td><td>最初から</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_vesper"><td>ベスパー</td><td>暗殺者</td><td>エピック</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_selene"><td>セレネ</td><td>召喚術師</td><td>エピック</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_astrid"><td>アストリッド</td><td>ネクロマンサー</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_gareth"><td>ガレス</td><td>聖騎士</td><td>エピック</td><td>坑道の心臓の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_isidor"><td>イシドール</td><td>魔剣士</td><td>エピック</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_ciel"><td>シエル</td><td>弓手</td><td>エピック</td><td>最初から</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_seraphine"><td>セラフィン</td><td>司祭</td><td>エピック</td><td>最初から</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_torvik"><td>トルヴィク</td><td>ルーン鍛冶師</td><td>エピック</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_ilse"><td>イルゼ</td><td>審問官</td><td>エピック</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_myra"><td>マイラ</td><td>胞子術師</td><td>エピック</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_eon"><td>イオン</td><td>時間術師</td><td>エピック</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_fang"><td>ファング</td><td>調教師</td><td>エピック</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_gideon"><td>ギディオン</td><td>技術者</td><td>エピック</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_zahra"><td>ザーラ</td><td>舞姫</td><td>エピック</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_vale"><td>ヴェイル</td><td>死神</td><td>エピック</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_raiden"><td>ライデン</td><td>嵐術師</td><td>エピック</td><td>嵐の機関室の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_thorne"><td>ソーン</td><td>根守</td><td>エピック</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_ragnar"><td>ラグナル</td><td>鉾槍兵</td><td>エピック</td><td>最初から</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_aerin"><td>エリン</td><td>鷹匠</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_marigold"><td>マリーゴールド</td><td>薬草師</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_dante"><td>ダンテ</td><td>決闘士</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_basalt"><td>バサルト</td><td>地脈術士</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_snare"><td>スネア</td><td>罠師</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_cassius"><td>カシウス</td><td>戦闘司祭</td><td>エピック</td><td>庭の母の庭の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="ja/contract_select/merc/merc_ozric"><td>オズリック</td><td>虚空術士</td><td>エピック</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>0.192308%</td></tr>
+</table></div>
+<h2>上級募集</h2>
+<p>所持済みの傭兵も新しい特性で加わります<br>10回以内にレア以上確定<br>50回以内にエピック確定</p>
+<h3>基本確率</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/premium_standard/base/uncommon"><td>アンコモン</td><td>67%</td><td>3</td><td>22.333333%</td><td>18</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/base/rare"><td>レア</td><td>30%</td><td>4</td><td>7.5%</td><td>31</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/base/epic"><td>エピック</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>10回目の確定</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/premium_standard/pity/rare"><td>レア</td><td>90.909091%</td><td>4</td><td>22.727273%</td><td>31</td><td>2.932551%</td></tr>
+<tr data-row="ja/premium_standard/pity/epic"><td>エピック</td><td>9.090909%</td><td>4</td><td>2.272727%</td><td>26</td><td>0.34965%</td></tr>
+</table></div>
+<h3>50回目の確定</h3>
+<div class="scroll"><table>
+<tr><th>レアリティ</th><th>レアリティの確率</th><th>傭兵の数 (開始時)</th><th>傭兵1人の確率 (開始時)</th><th>傭兵の数 (全解放)</th><th>傭兵1人の確率 (全解放)</th></tr>
+<tr data-row="ja/premium_standard/ceiling/epic"><td>エピック</td><td>100%</td><td>4</td><td>25%</td><td>26</td><td>3.846154%</td></tr>
+</table></div>
+<h3>傭兵別確率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>レアリティ</th><th>募集に出る時期</th><th>開始時</th><th>全解放</th></tr>
+<tr data-row="ja/premium_standard/merc/merc_ysolde"><td>イゾルデ</td><td>黒魔術師</td><td>アンコモン</td><td>最初から</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_corvin"><td>コルビン</td><td>騎士</td><td>アンコモン</td><td>最初から</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_juno"><td>ジュノ</td><td>吟遊詩人</td><td>アンコモン</td><td>最初から</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_marta"><td>マルタ</td><td>盾兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_hagen"><td>ハーゲン</td><td>狂戦士</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_orel"><td>オレル</td><td>槍兵</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_silas"><td>サイラス</td><td>暗殺者</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_miho"><td>ミホ</td><td>武闘家</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_rolf"><td>ロルフ</td><td>弩兵</td><td>アンコモン</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_rowen"><td>ロウェン</td><td>銃士</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_emon"><td>エモン</td><td>召喚術師</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_vien"><td>ビエン</td><td>ネクロマンサー</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_vail"><td>ヴェイル</td><td>ドルイド</td><td>アンコモン</td><td>母茸の巣の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_lucian"><td>ルシアン</td><td>聖職者</td><td>アンコモン</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_cray"><td>クレイ</td><td>錬金術師</td><td>アンコモン</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_karo"><td>カロ</td><td>呪術師</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_rosalyn"><td>ロザリン</td><td>聖騎士</td><td>アンコモン</td><td>坑道の心臓の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_drake"><td>ドレイク</td><td>魔剣士</td><td>アンコモン</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_mirela"><td>ミレラ</td><td>司祭</td><td>レア</td><td>最初から</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_aldric"><td>アルドリック</td><td>剣士</td><td>レア</td><td>最初から</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_bern"><td>ベルン</td><td>盾兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_brigit"><td>ブリギット</td><td>狂戦士</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_cassia"><td>カシア</td><td>槍兵</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_doran"><td>ドラン</td><td>武闘家</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_iven"><td>イベン</td><td>弩兵</td><td>レア</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_felix"><td>フェリックス</td><td>銃士</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_elm"><td>エルム</td><td>ドルイド</td><td>レア</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_agatha"><td>アガタ</td><td>聖職者</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_nerissa"><td>ネリッサ</td><td>錬金術師</td><td>レア</td><td>鋳造ゴーレム工房の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_yara"><td>ヤラ</td><td>呪術師</td><td>レア</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_nox"><td>ノックス</td><td>黒魔術師</td><td>レア</td><td>最初から</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_hulda"><td>フルダ</td><td>ルーン鍛冶師</td><td>レア</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_aurel"><td>アウレル</td><td>審問官</td><td>レア</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_fennel"><td>フェネル</td><td>胞子術師</td><td>レア</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_orrin"><td>オリン</td><td>時間術師</td><td>レア</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_rhea"><td>レア</td><td>調教師</td><td>レア</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_nixie"><td>ニクシー</td><td>技術者</td><td>レア</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_sora"><td>ソラ</td><td>舞姫</td><td>レア</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_morrow"><td>モロー</td><td>死神</td><td>レア</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_tamsin"><td>タムシン</td><td>嵐術師</td><td>レア</td><td>嵐の機関室の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_bramble"><td>ブランブル</td><td>根守</td><td>レア</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_ottilie"><td>オティリー</td><td>鉾槍兵</td><td>レア</td><td>最初から</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_kito"><td>キト</td><td>鷹匠</td><td>レア</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_linden"><td>リンデン</td><td>薬草師</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_estelle"><td>エステル</td><td>決闘士</td><td>レア</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_tessa"><td>テッサ</td><td>地脈術士</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_burke"><td>バーク</td><td>罠師</td><td>レア</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_helga"><td>ヘルガ</td><td>戦闘司祭</td><td>レア</td><td>庭の母の庭の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_umbra"><td>ウンブラ</td><td>虚空術士</td><td>レア</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_sefa"><td>セファ</td><td>元素術士</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_vesper"><td>ベスパー</td><td>暗殺者</td><td>エピック</td><td>老いた牙の巣穴の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_selene"><td>セレネ</td><td>召喚術師</td><td>エピック</td><td>母茸の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_astrid"><td>アストリッド</td><td>ネクロマンサー</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_gareth"><td>ガレス</td><td>聖騎士</td><td>エピック</td><td>坑道の心臓の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_isidor"><td>イシドール</td><td>魔剣士</td><td>エピック</td><td>溶鉄の巨像の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_ciel"><td>シエル</td><td>弓手</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_seraphine"><td>セラフィン</td><td>司祭</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_torvik"><td>トルヴィク</td><td>ルーン鍛冶師</td><td>エピック</td><td>水晶巨神の間の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_ilse"><td>イルゼ</td><td>審問官</td><td>エピック</td><td>火葬司教の祭壇の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_myra"><td>マイラ</td><td>胞子術師</td><td>エピック</td><td>胞子雨の女王の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_eon"><td>イオン</td><td>時間術師</td><td>エピック</td><td>書庫守護者の閲覧室の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_fang"><td>ファング</td><td>調教師</td><td>エピック</td><td>大掘削者の穴の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_gideon"><td>ギディオン</td><td>技術者</td><td>エピック</td><td>金庫自動人形の扉の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_zahra"><td>ザーラ</td><td>舞姫</td><td>エピック</td><td>溶けた飛竜の巣の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_vale"><td>ヴェイル</td><td>死神</td><td>エピック</td><td>霜の亡者王の玉座の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_raiden"><td>ライデン</td><td>嵐術師</td><td>エピック</td><td>嵐の機関室の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_thorne"><td>ソーン</td><td>根守</td><td>エピック</td><td>古木の根の王の深淵の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_ragnar"><td>ラグナル</td><td>鉾槍兵</td><td>エピック</td><td>最初から</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_aerin"><td>エリン</td><td>鷹匠</td><td>エピック</td><td>沈んだ金庫の番人の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_marigold"><td>マリーゴールド</td><td>薬草師</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_dante"><td>ダンテ</td><td>決闘士</td><td>エピック</td><td>鐘守の亡霊の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_basalt"><td>バサルト</td><td>地脈術士</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_snare"><td>スネア</td><td>罠師</td><td>エピック</td><td>棘背の女王の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_cassius"><td>カシウス</td><td>戦闘司祭</td><td>エピック</td><td>庭の母の庭の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="ja/premium_standard/merc/merc_ozric"><td>オズリック</td><td>虚空術士</td><td>エピック</td><td>骨の大海獣の海の勝利後</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>確率変更履歴</h2>
+<h3>ver.2 2026-12-11</h3>
+<ul>
+<li>傭兵契約書 コモン 60% → 57%</li>
+<li>傭兵契約書 レア 9% → 10%</li>
+<li>傭兵契約書 エピック 1% → 3%</li>
+<li>上級募集 アンコモン 67%(新規)</li>
+<li>上級募集 レア 30%(新規)</li>
+<li>上級募集 エピック 3%(新規)</li>
+</ul>
+<h3>ver.1 2026-12-09</h3>
+<ul>
+<li>傭兵契約書 コモン 60%(新規)</li>
+<li>傭兵契約書 アンコモン 30%(新規)</li>
+<li>傭兵契約書 レア 9%(新規)</li>
+<li>傭兵契約書 エピック 1%(新規)</li>
+<li>指名契約書 アンコモン 60%(新規)</li>
+<li>指名契約書 レア 35%(新規)</li>
+<li>指名契約書 エピック 5%(新規)</li>
+</ul>
+<h2>お問い合わせ</h2>
+<p><a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a></p>
+</section>
+<section id="zh-Hant" lang="zh-Hant">
+<h1>傭兵秘密基地 機率資訊</h1>
+<p class="muted">第 2 版 2026-12-11<br><a href="#ko">한국어</a>, <a href="#en">English</a>, <a href="#ja">日本語</a></p>
+<p>此處列出招募傭兵所用的契約書與高級招募的機率，與遊戲內招募畫面的「機率資訊」數值相同。</p>
+<p>系統先決定稀有度，再從該稀有度目前可招募的傭兵中，以相同機率選出一名。首次在遠征中獲勝會解鎖新職業，該職業的傭兵也會加入招募，並在同一稀有度內重新分配機率。表中的「開始」為剛開始遊戲時的數值，「全部」為所有職業都解鎖後的數值。</p>
+<p>機率四捨五入至小數點後第六位。</p>
+<h2>傭兵契約書</h2>
+<p>已擁有的傭兵也會以新特性加入<br>10 次內必定獲得 稀有 以上</p>
+<h3>基本機率</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/contract_common/base/common"><td>普通</td><td>57%</td><td>7</td><td>8.142857%</td><td>39</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/base/uncommon"><td>優良</td><td>30%</td><td>3</td><td>10%</td><td>18</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/base/rare"><td>稀有</td><td>10%</td><td>4</td><td>2.5%</td><td>31</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/base/epic"><td>英雄</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>第 10 次必得</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/contract_common/pity/rare"><td>稀有</td><td>76.923077%</td><td>4</td><td>19.230769%</td><td>31</td><td>2.48139%</td></tr>
+<tr data-row="zh-Hant/contract_common/pity/epic"><td>英雄</td><td>23.076923%</td><td>4</td><td>5.769231%</td><td>26</td><td>0.887574%</td></tr>
+</table></div>
+<h3>各傭兵機率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>稀有度</th><th>可招募時間</th><th>開始</th><th>全部</th></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_brann"><td>布蘭</td><td>騎士</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_odile"><td>奧蒂爾</td><td>祭司</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_kestrel"><td>凱斯特</td><td>元素術士</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_pell"><td>佩爾</td><td>劍士</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tobin"><td>托賓</td><td>吟遊詩人</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_hanna"><td>漢娜</td><td>弓箭手</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_godwin"><td>戈德溫</td><td>盾兵</td><td>普通</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ursa"><td>烏爾莎</td><td>狂戰士</td><td>普通</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ren"><td>蓮</td><td>槍兵</td><td>普通</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_nia"><td>妮雅</td><td>刺客</td><td>普通</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tal"><td>塔爾</td><td>武鬥家</td><td>普通</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_petra"><td>佩特拉</td><td>弩兵</td><td>普通</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_jasper"><td>賈斯珀</td><td>槍手</td><td>普通</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_lina"><td>莉娜</td><td>召喚師</td><td>普通</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_morg"><td>莫格</td><td>死靈法師</td><td>普通</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_fern"><td>芬恩</td><td>德魯伊</td><td>普通</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_bea"><td>貝雅</td><td>神職者</td><td>普通</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_pip"><td>皮普</td><td>煉金術士</td><td>普通</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tui"><td>圖伊</td><td>薩滿</td><td>普通</td><td>熔渣巨像獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_elden"><td>艾爾登</td><td>聖騎士</td><td>普通</td><td>礦坑之心獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_kira"><td>琪拉</td><td>魔劍士</td><td>普通</td><td>熔渣巨像獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_brom"><td>布洛姆</td><td>符文工匠</td><td>普通</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_vesna"><td>薇絲娜</td><td>審問官</td><td>普通</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_moss"><td>莫斯</td><td>孢子術士</td><td>普通</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tick"><td>提克</td><td>時間術士</td><td>普通</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_garr"><td>加爾</td><td>馴獸師</td><td>普通</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_bolt"><td>伯特</td><td>技師</td><td>普通</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_lilia"><td>莉莉亞</td><td>舞者</td><td>普通</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_crow"><td>克羅</td><td>死神</td><td>普通</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_zephyr"><td>澤菲爾</td><td>風暴術士</td><td>普通</td><td>風暴機關室獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_oakley"><td>奧克利</td><td>根鬚守護者</td><td>普通</td><td>古木根王之淵獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_gunnar"><td>古納爾</td><td>戟兵</td><td>普通</td><td>一開始</td><td>8.142857%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_wren"><td>倫</td><td>獵鷹人</td><td>普通</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_sage"><td>賽吉</td><td>藥草師</td><td>普通</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_rafe"><td>雷夫</td><td>決鬥家</td><td>普通</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_flint"><td>弗林特</td><td>地脈術士</td><td>普通</td><td>背棘女王獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_hazel"><td>海瑟</td><td>陷阱獵人</td><td>普通</td><td>背棘女王獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_aldo"><td>阿爾多</td><td>戰鬥祭司</td><td>普通</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_nyx"><td>妮克斯</td><td>虛空術士</td><td>普通</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>1.461538%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ysolde"><td>伊索德</td><td>黑魔法師</td><td>優良</td><td>一開始</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_corvin"><td>科爾文</td><td>騎士</td><td>優良</td><td>一開始</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_juno"><td>朱諾</td><td>吟遊詩人</td><td>優良</td><td>一開始</td><td>10%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_marta"><td>瑪爾塔</td><td>盾兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_hagen"><td>哈根</td><td>狂戰士</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_orel"><td>奧雷爾</td><td>槍兵</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_silas"><td>賽拉斯</td><td>刺客</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_miho"><td>美穗</td><td>武鬥家</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_rolf"><td>羅爾夫</td><td>弩兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_rowen"><td>羅恩</td><td>槍手</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_emon"><td>艾蒙</td><td>召喚師</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_vien"><td>維恩</td><td>死靈法師</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_vail"><td>維爾</td><td>德魯伊</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_lucian"><td>盧西安</td><td>神職者</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_cray"><td>克雷</td><td>煉金術士</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_karo"><td>卡羅</td><td>薩滿</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_rosalyn"><td>羅莎琳</td><td>聖騎士</td><td>優良</td><td>礦坑之心獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_drake"><td>德雷克</td><td>魔劍士</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>1.666667%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_mirela"><td>米蕾拉</td><td>祭司</td><td>稀有</td><td>一開始</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_aldric"><td>奧德里克</td><td>劍士</td><td>稀有</td><td>一開始</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_bern"><td>伯恩</td><td>盾兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_brigit"><td>布麗姬特</td><td>狂戰士</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_cassia"><td>卡西亞</td><td>槍兵</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_doran"><td>多蘭</td><td>武鬥家</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_iven"><td>艾文</td><td>弩兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_felix"><td>菲利克斯</td><td>槍手</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_elm"><td>艾姆</td><td>德魯伊</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_agatha"><td>阿加莎</td><td>神職者</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_nerissa"><td>妮莉莎</td><td>煉金術士</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_yara"><td>雅拉</td><td>薩滿</td><td>稀有</td><td>熔渣巨像獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_nox"><td>諾克斯</td><td>黑魔法師</td><td>稀有</td><td>一開始</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_hulda"><td>胡爾達</td><td>符文工匠</td><td>稀有</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_aurel"><td>奧瑞爾</td><td>審問官</td><td>稀有</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_fennel"><td>費內爾</td><td>孢子術士</td><td>稀有</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_orrin"><td>奧林</td><td>時間術士</td><td>稀有</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_rhea"><td>蕾雅</td><td>馴獸師</td><td>稀有</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_nixie"><td>妮可西</td><td>技師</td><td>稀有</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_sora"><td>空</td><td>舞者</td><td>稀有</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_morrow"><td>莫羅</td><td>死神</td><td>稀有</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tamsin"><td>塔姆辛</td><td>風暴術士</td><td>稀有</td><td>風暴機關室獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_bramble"><td>布蘭柏</td><td>根鬚守護者</td><td>稀有</td><td>古木根王之淵獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ottilie"><td>奧蒂莉</td><td>戟兵</td><td>稀有</td><td>一開始</td><td>2.5%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_kito"><td>奇多</td><td>獵鷹人</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_linden"><td>林登</td><td>藥草師</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_estelle"><td>艾絲黛爾</td><td>決鬥家</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_tessa"><td>泰莎</td><td>地脈術士</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_burke"><td>伯克</td><td>陷阱獵人</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_helga"><td>赫爾加</td><td>戰鬥祭司</td><td>稀有</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_umbra"><td>昂布拉</td><td>虛空術士</td><td>稀有</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>0.322581%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_sefa"><td>塞法</td><td>元素術士</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_vesper"><td>維斯珀</td><td>刺客</td><td>英雄</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_selene"><td>賽勒涅</td><td>召喚師</td><td>英雄</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_astrid"><td>阿斯翠</td><td>死靈法師</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_gareth"><td>加雷斯</td><td>聖騎士</td><td>英雄</td><td>礦坑之心獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_isidor"><td>伊西多</td><td>魔劍士</td><td>英雄</td><td>熔渣巨像獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ciel"><td>席耶爾</td><td>弓箭手</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_seraphine"><td>瑟拉芬</td><td>祭司</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_torvik"><td>托維克</td><td>符文工匠</td><td>英雄</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ilse"><td>伊爾澤</td><td>審問官</td><td>英雄</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_myra"><td>米拉</td><td>孢子術士</td><td>英雄</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_eon"><td>伊恩</td><td>時間術士</td><td>英雄</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_fang"><td>凡</td><td>馴獸師</td><td>英雄</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_gideon"><td>吉迪恩</td><td>技師</td><td>英雄</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_zahra"><td>莎拉</td><td>舞者</td><td>英雄</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_vale"><td>維爾</td><td>死神</td><td>英雄</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_raiden"><td>雷登</td><td>風暴術士</td><td>英雄</td><td>風暴機關室獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_thorne"><td>索恩</td><td>根鬚守護者</td><td>英雄</td><td>古木根王之淵獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ragnar"><td>拉格納</td><td>戟兵</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_aerin"><td>艾琳</td><td>獵鷹人</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_marigold"><td>瑪莉戈德</td><td>藥草師</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_dante"><td>但丁</td><td>決鬥家</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_basalt"><td>巴薩特</td><td>地脈術士</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_snare"><td>斯奈爾</td><td>陷阱獵人</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_cassius"><td>卡西烏斯</td><td>戰鬥祭司</td><td>英雄</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/contract_common/merc/merc_ozric"><td>奧茲里克</td><td>虛空術士</td><td>英雄</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>指名契約書</h2>
+<p>此契約書會抽出 3 名不同的傭兵作為候選，再由玩家選擇其中一名。下表為第一位候選的機率。其餘候選也以相同機率抽選，若抽到已出現的傭兵，會重新抽選直到出現不同的傭兵為止。</p>
+<p>已擁有的傭兵也會以新特性加入</p>
+<h3>第一位候選抽選的基本機率</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/contract_select/base/uncommon"><td>優良</td><td>60%</td><td>3</td><td>20%</td><td>18</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/base/rare"><td>稀有</td><td>35%</td><td>4</td><td>8.75%</td><td>31</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/base/epic"><td>英雄</td><td>5%</td><td>4</td><td>1.25%</td><td>26</td><td>0.192308%</td></tr>
+</table></div>
+<h3>各傭兵機率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>稀有度</th><th>可招募時間</th><th>開始</th><th>全部</th></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ysolde"><td>伊索德</td><td>黑魔法師</td><td>優良</td><td>一開始</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_corvin"><td>科爾文</td><td>騎士</td><td>優良</td><td>一開始</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_juno"><td>朱諾</td><td>吟遊詩人</td><td>優良</td><td>一開始</td><td>20%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_marta"><td>瑪爾塔</td><td>盾兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_hagen"><td>哈根</td><td>狂戰士</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_orel"><td>奧雷爾</td><td>槍兵</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_silas"><td>賽拉斯</td><td>刺客</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_miho"><td>美穗</td><td>武鬥家</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_rolf"><td>羅爾夫</td><td>弩兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_rowen"><td>羅恩</td><td>槍手</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_emon"><td>艾蒙</td><td>召喚師</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_vien"><td>維恩</td><td>死靈法師</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_vail"><td>維爾</td><td>德魯伊</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_lucian"><td>盧西安</td><td>神職者</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_cray"><td>克雷</td><td>煉金術士</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_karo"><td>卡羅</td><td>薩滿</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_rosalyn"><td>羅莎琳</td><td>聖騎士</td><td>優良</td><td>礦坑之心獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_drake"><td>德雷克</td><td>魔劍士</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>3.333333%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_mirela"><td>米蕾拉</td><td>祭司</td><td>稀有</td><td>一開始</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_aldric"><td>奧德里克</td><td>劍士</td><td>稀有</td><td>一開始</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_bern"><td>伯恩</td><td>盾兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_brigit"><td>布麗姬特</td><td>狂戰士</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_cassia"><td>卡西亞</td><td>槍兵</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_doran"><td>多蘭</td><td>武鬥家</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_iven"><td>艾文</td><td>弩兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_felix"><td>菲利克斯</td><td>槍手</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_elm"><td>艾姆</td><td>德魯伊</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_agatha"><td>阿加莎</td><td>神職者</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_nerissa"><td>妮莉莎</td><td>煉金術士</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_yara"><td>雅拉</td><td>薩滿</td><td>稀有</td><td>熔渣巨像獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_nox"><td>諾克斯</td><td>黑魔法師</td><td>稀有</td><td>一開始</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_hulda"><td>胡爾達</td><td>符文工匠</td><td>稀有</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_aurel"><td>奧瑞爾</td><td>審問官</td><td>稀有</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_fennel"><td>費內爾</td><td>孢子術士</td><td>稀有</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_orrin"><td>奧林</td><td>時間術士</td><td>稀有</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_rhea"><td>蕾雅</td><td>馴獸師</td><td>稀有</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_nixie"><td>妮可西</td><td>技師</td><td>稀有</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_sora"><td>空</td><td>舞者</td><td>稀有</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_morrow"><td>莫羅</td><td>死神</td><td>稀有</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_tamsin"><td>塔姆辛</td><td>風暴術士</td><td>稀有</td><td>風暴機關室獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_bramble"><td>布蘭柏</td><td>根鬚守護者</td><td>稀有</td><td>古木根王之淵獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ottilie"><td>奧蒂莉</td><td>戟兵</td><td>稀有</td><td>一開始</td><td>8.75%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_kito"><td>奇多</td><td>獵鷹人</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_linden"><td>林登</td><td>藥草師</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_estelle"><td>艾絲黛爾</td><td>決鬥家</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_tessa"><td>泰莎</td><td>地脈術士</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_burke"><td>伯克</td><td>陷阱獵人</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_helga"><td>赫爾加</td><td>戰鬥祭司</td><td>稀有</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_umbra"><td>昂布拉</td><td>虛空術士</td><td>稀有</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>1.129032%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_sefa"><td>塞法</td><td>元素術士</td><td>英雄</td><td>一開始</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_vesper"><td>維斯珀</td><td>刺客</td><td>英雄</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_selene"><td>賽勒涅</td><td>召喚師</td><td>英雄</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_astrid"><td>阿斯翠</td><td>死靈法師</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_gareth"><td>加雷斯</td><td>聖騎士</td><td>英雄</td><td>礦坑之心獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_isidor"><td>伊西多</td><td>魔劍士</td><td>英雄</td><td>熔渣巨像獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ciel"><td>席耶爾</td><td>弓箭手</td><td>英雄</td><td>一開始</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_seraphine"><td>瑟拉芬</td><td>祭司</td><td>英雄</td><td>一開始</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_torvik"><td>托維克</td><td>符文工匠</td><td>英雄</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ilse"><td>伊爾澤</td><td>審問官</td><td>英雄</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_myra"><td>米拉</td><td>孢子術士</td><td>英雄</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_eon"><td>伊恩</td><td>時間術士</td><td>英雄</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_fang"><td>凡</td><td>馴獸師</td><td>英雄</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_gideon"><td>吉迪恩</td><td>技師</td><td>英雄</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_zahra"><td>莎拉</td><td>舞者</td><td>英雄</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_vale"><td>維爾</td><td>死神</td><td>英雄</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_raiden"><td>雷登</td><td>風暴術士</td><td>英雄</td><td>風暴機關室獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_thorne"><td>索恩</td><td>根鬚守護者</td><td>英雄</td><td>古木根王之淵獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ragnar"><td>拉格納</td><td>戟兵</td><td>英雄</td><td>一開始</td><td>1.25%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_aerin"><td>艾琳</td><td>獵鷹人</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_marigold"><td>瑪莉戈德</td><td>藥草師</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_dante"><td>但丁</td><td>決鬥家</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_basalt"><td>巴薩特</td><td>地脈術士</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_snare"><td>斯奈爾</td><td>陷阱獵人</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_cassius"><td>卡西烏斯</td><td>戰鬥祭司</td><td>英雄</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+<tr data-row="zh-Hant/contract_select/merc/merc_ozric"><td>奧茲里克</td><td>虛空術士</td><td>英雄</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>0.192308%</td></tr>
+</table></div>
+<h2>高級招募</h2>
+<p>已擁有的傭兵也會以新特性加入<br>10 次內必定獲得 稀有 以上<br>50 次內必定獲得 英雄</p>
+<h3>基本機率</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/premium_standard/base/uncommon"><td>優良</td><td>67%</td><td>3</td><td>22.333333%</td><td>18</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/base/rare"><td>稀有</td><td>30%</td><td>4</td><td>7.5%</td><td>31</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/base/epic"><td>英雄</td><td>3%</td><td>4</td><td>0.75%</td><td>26</td><td>0.115385%</td></tr>
+</table></div>
+<h3>第 10 次必得</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/premium_standard/pity/rare"><td>稀有</td><td>90.909091%</td><td>4</td><td>22.727273%</td><td>31</td><td>2.932551%</td></tr>
+<tr data-row="zh-Hant/premium_standard/pity/epic"><td>英雄</td><td>9.090909%</td><td>4</td><td>2.272727%</td><td>26</td><td>0.34965%</td></tr>
+</table></div>
+<h3>第 50 次必得</h3>
+<div class="scroll"><table>
+<tr><th>稀有度</th><th>稀有度機率</th><th>傭兵人數 (開始)</th><th>單一傭兵機率 (開始)</th><th>傭兵人數 (全部)</th><th>單一傭兵機率 (全部)</th></tr>
+<tr data-row="zh-Hant/premium_standard/ceiling/epic"><td>英雄</td><td>100%</td><td>4</td><td>25%</td><td>26</td><td>3.846154%</td></tr>
+</table></div>
+<h3>各傭兵機率</h3>
+<div class="scroll"><table>
+<tr><th>傭兵</th><th>職業</th><th>稀有度</th><th>可招募時間</th><th>開始</th><th>全部</th></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ysolde"><td>伊索德</td><td>黑魔法師</td><td>優良</td><td>一開始</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_corvin"><td>科爾文</td><td>騎士</td><td>優良</td><td>一開始</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_juno"><td>朱諾</td><td>吟遊詩人</td><td>優良</td><td>一開始</td><td>22.333333%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_marta"><td>瑪爾塔</td><td>盾兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_hagen"><td>哈根</td><td>狂戰士</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_orel"><td>奧雷爾</td><td>槍兵</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_silas"><td>賽拉斯</td><td>刺客</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_miho"><td>美穗</td><td>武鬥家</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_rolf"><td>羅爾夫</td><td>弩兵</td><td>優良</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_rowen"><td>羅恩</td><td>槍手</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_emon"><td>艾蒙</td><td>召喚師</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_vien"><td>維恩</td><td>死靈法師</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_vail"><td>維爾</td><td>德魯伊</td><td>優良</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_lucian"><td>盧西安</td><td>神職者</td><td>優良</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_cray"><td>克雷</td><td>煉金術士</td><td>優良</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_karo"><td>卡羅</td><td>薩滿</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_rosalyn"><td>羅莎琳</td><td>聖騎士</td><td>優良</td><td>礦坑之心獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_drake"><td>德雷克</td><td>魔劍士</td><td>優良</td><td>熔渣巨像獲勝後</td><td>0%</td><td>3.722222%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_mirela"><td>米蕾拉</td><td>祭司</td><td>稀有</td><td>一開始</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_aldric"><td>奧德里克</td><td>劍士</td><td>稀有</td><td>一開始</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_bern"><td>伯恩</td><td>盾兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_brigit"><td>布麗姬特</td><td>狂戰士</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_cassia"><td>卡西亞</td><td>槍兵</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_doran"><td>多蘭</td><td>武鬥家</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_iven"><td>艾文</td><td>弩兵</td><td>稀有</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_felix"><td>菲利克斯</td><td>槍手</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_elm"><td>艾姆</td><td>德魯伊</td><td>稀有</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_agatha"><td>阿加莎</td><td>神職者</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_nerissa"><td>妮莉莎</td><td>煉金術士</td><td>稀有</td><td>鑄造魔像工坊獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_yara"><td>雅拉</td><td>薩滿</td><td>稀有</td><td>熔渣巨像獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_nox"><td>諾克斯</td><td>黑魔法師</td><td>稀有</td><td>一開始</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_hulda"><td>胡爾達</td><td>符文工匠</td><td>稀有</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_aurel"><td>奧瑞爾</td><td>審問官</td><td>稀有</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_fennel"><td>費內爾</td><td>孢子術士</td><td>稀有</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_orrin"><td>奧林</td><td>時間術士</td><td>稀有</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_rhea"><td>蕾雅</td><td>馴獸師</td><td>稀有</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_nixie"><td>妮可西</td><td>技師</td><td>稀有</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_sora"><td>空</td><td>舞者</td><td>稀有</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_morrow"><td>莫羅</td><td>死神</td><td>稀有</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_tamsin"><td>塔姆辛</td><td>風暴術士</td><td>稀有</td><td>風暴機關室獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_bramble"><td>布蘭柏</td><td>根鬚守護者</td><td>稀有</td><td>古木根王之淵獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ottilie"><td>奧蒂莉</td><td>戟兵</td><td>稀有</td><td>一開始</td><td>7.5%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_kito"><td>奇多</td><td>獵鷹人</td><td>稀有</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_linden"><td>林登</td><td>藥草師</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_estelle"><td>艾絲黛爾</td><td>決鬥家</td><td>稀有</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_tessa"><td>泰莎</td><td>地脈術士</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_burke"><td>伯克</td><td>陷阱獵人</td><td>稀有</td><td>背棘女王獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_helga"><td>赫爾加</td><td>戰鬥祭司</td><td>稀有</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_umbra"><td>昂布拉</td><td>虛空術士</td><td>稀有</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>0.967742%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_sefa"><td>塞法</td><td>元素術士</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_vesper"><td>維斯珀</td><td>刺客</td><td>英雄</td><td>老獠牙的洞穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_selene"><td>賽勒涅</td><td>召喚師</td><td>英雄</td><td>母菇的巢穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_astrid"><td>阿斯翠</td><td>死靈法師</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_gareth"><td>加雷斯</td><td>聖騎士</td><td>英雄</td><td>礦坑之心獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_isidor"><td>伊西多</td><td>魔劍士</td><td>英雄</td><td>熔渣巨像獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ciel"><td>席耶爾</td><td>弓箭手</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_seraphine"><td>瑟拉芬</td><td>祭司</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_torvik"><td>托維克</td><td>符文工匠</td><td>英雄</td><td>水晶巨像之間獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ilse"><td>伊爾澤</td><td>審問官</td><td>英雄</td><td>火葬主教祭壇獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_myra"><td>米拉</td><td>孢子術士</td><td>英雄</td><td>孢子雨女王之巢獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_eon"><td>伊恩</td><td>時間術士</td><td>英雄</td><td>書庫守護者閱覽室獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_fang"><td>凡</td><td>馴獸師</td><td>英雄</td><td>巨型掘地者之穴獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_gideon"><td>吉迪恩</td><td>技師</td><td>英雄</td><td>金庫自動人偶之門獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_zahra"><td>莎拉</td><td>舞者</td><td>英雄</td><td>熔融飛龍之巢獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_vale"><td>維爾</td><td>死神</td><td>英雄</td><td>霜凍亡者王王座獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_raiden"><td>雷登</td><td>風暴術士</td><td>英雄</td><td>風暴機關室獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_thorne"><td>索恩</td><td>根鬚守護者</td><td>英雄</td><td>古木根王之淵獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ragnar"><td>拉格納</td><td>戟兵</td><td>英雄</td><td>一開始</td><td>0.75%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_aerin"><td>艾琳</td><td>獵鷹人</td><td>英雄</td><td>沉沒金庫的守衛獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_marigold"><td>瑪莉戈德</td><td>藥草師</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_dante"><td>但丁</td><td>決鬥家</td><td>英雄</td><td>鐘守亡靈獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_basalt"><td>巴薩特</td><td>地脈術士</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_snare"><td>斯奈爾</td><td>陷阱獵人</td><td>英雄</td><td>背棘女王獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_cassius"><td>卡西烏斯</td><td>戰鬥祭司</td><td>英雄</td><td>花園之母的庭院獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+<tr data-row="zh-Hant/premium_standard/merc/merc_ozric"><td>奧茲里克</td><td>虛空術士</td><td>英雄</td><td>白骨巨獸之海獲勝後</td><td>0%</td><td>0.115385%</td></tr>
+</table></div>
+<h2>機率變更紀錄</h2>
+<h3>第 2 版 2026-12-11</h3>
+<ul>
+<li>傭兵契約書 普通 60% → 57%</li>
+<li>傭兵契約書 稀有 9% → 10%</li>
+<li>傭兵契約書 英雄 1% → 3%</li>
+<li>高級招募 優良 67%（新增）</li>
+<li>高級招募 稀有 30%（新增）</li>
+<li>高級招募 英雄 3%（新增）</li>
+</ul>
+<h3>第 1 版 2026-12-09</h3>
+<ul>
+<li>傭兵契約書 普通 60%（新增）</li>
+<li>傭兵契約書 優良 30%（新增）</li>
+<li>傭兵契約書 稀有 9%（新增）</li>
+<li>傭兵契約書 英雄 1%（新增）</li>
+<li>指名契約書 優良 60%（新增）</li>
+<li>指名契約書 稀有 35%（新增）</li>
+<li>指名契約書 英雄 5%（新增）</li>
+</ul>
+<h2>聯絡方式</h2>
+<p><a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
